@@ -1,8 +1,18 @@
-# React + Vite
+# dev-site
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Katie Elizabeth Brown's freelance web design & content site: the sister site to
+[author-site](https://github.com/katieb93/author-site). Same fonts, palette
+and card/modal patterns; different content.
 
-Currently, two official plugins are available:
+```sh
+npm install
+npm run dev      # local dev server
+npm run build    # production build in dist/
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Where to edit things
+
+- `src/content.js`: every word on the page (journey, projects, resume, links).
+  Fill in `repoUrl` / `liveUrl` on a project to show its GitHub and demo buttons.
+- `src/links.js`: social links, email, and the URL of the writing site.
+- `src/App.css`: styles. Palette variables are at the top.
